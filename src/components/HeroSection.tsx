@@ -82,7 +82,7 @@ export default function HeroSection() {
       // Car scroll animation — moves from right edge to left across viewport
       if (carRef.current && sectionRef.current) {
         // Set initial position off-screen to the right
-        gsap.set(carRef.current, { x: "80vw" });
+        gsap.set(carRef.current, { x: "80vw", willChange: "transform" });
 
         ScrollTrigger.create({
           trigger: sectionRef.current,
@@ -92,11 +92,12 @@ export default function HeroSection() {
           onUpdate: (self) => {
             const progress = self.progress;
             // From 80vw (right, off-screen) to -60vw (left, off-screen)
-            const xValue = 80 - progress * 160;
-            gsap.to(carRef.current, {
+            // Use eased interpolation for smoother motion
+            const easeProgress = progress; // GSAP's scrub already handles easing
+            const xValue = 80 - easeProgress * 160;
+            gsap.set(carRef.current, {
               x: `${xValue}vw`,
-              duration: 0.1,
-              ease: "none",
+              force3D: true, // Enable GPU acceleration
             });
           },
         });
