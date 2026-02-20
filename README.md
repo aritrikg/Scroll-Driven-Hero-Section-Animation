@@ -323,22 +323,6 @@ MIT License - feel free to use this project for personal or commercial purposes.
 
 ---
 
-## 👤 Author
-
-**Itzfizz** - [GitHub](https://github.com)
-
-Built with ❤️ using React, GSAP, and Tailwind CSS
-
----
-
-## 🔗 Live Demo & Resources
-
-- **Live Demo**: [Deploy on GitHub Pages](https://yourusername.github.io/scroll-bloom)
-- **Reference**: [Car Scroll Animation](https://paraschaturvedi.github.io/car-scroll-animation)
-- **GSAP Docs**: [GSAP Animation Library](https://gsap.com)
-- **ScrollTrigger**: [Scroll-Based Animations](https://gsap.com/docs/v3/Plugins/ScrollTrigger)
-
----
 
 ## ✨ Key Takeaways
 
